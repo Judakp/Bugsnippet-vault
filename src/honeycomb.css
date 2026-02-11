@@ -1,0 +1,40 @@
+:root {
+  --honeycomb-bg: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cdefs%3E%3ClinearGradient id='grad' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' style='stop-color:%23333333;stop-opacity:0.3' /%3E%3Cstop offset='100%25' style='stop-color:%23222222;stop-opacity:0.3' /%3E%3C/linearGradient%3E%3C/defs%3E%3Cg fill='none' stroke='%23333333' stroke-width='1' stroke-opacity='0.4'%3E%3Cpolygon points='30,0 40,8.66 40,25.98 30,34.64 20,25.98 20,8.66'/%3E%3Cpolygon points='60,15 70,23.66 70,40.98 60,49.64 50,40.98 50,23.66'/%3E%3Cpolygon points='0,15 10,23.66 10,40.98 0,49.64 -10,40.98 -10,23.66'/%3E%3Cpolygon points='30,30 40,38.66 40,55.98 30,64.64 20,55.98 20,38.66'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* Honeycomb background utility */
+.honeycomb-bg {
+  background-color: #000000;
+  background-image: var(--honeycomb-bg);
+  background-attachment: fixed;
+}
+
+/* For full page background */
+body.honeycomb-bg {
+  background-color: #000000;
+  background-image: var(--honeycomb-bg);
+  background-attachment: fixed;
+  min-height: 100vh;
+}
+
+/* Alternative: Dense honeycomb for more coverage */
+:root {
+  --honeycomb-dense-bg: url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cdefs%3E%3CpatternId='hexagon'%3E%3Cpolygon points='20,0 30,5.77 30,17.32 20,23.09 10,17.32 10,5.77' fill='none' stroke='%23404040' stroke-width='0.8' stroke-opacity='0.5'/%3E%3C/pattern%3E%3C/defs%3E%3Crect width='40' height='40' fill='%23000000'/%3E%3Cpolygon points='20,0 30,5.77 30,17.32 20,23.09 10,17.32 10,5.77' fill='none' stroke='%23404040' stroke-width='0.8' stroke-opacity='0.5'/%3E%3Cpolygon points='20,20 30,25.77 30,37.32 20,43.09 10,37.32 10,25.77' fill='none' stroke='%23404040' stroke-width='0.8' stroke-opacity='0.5'/%3E%3C/svg%3E");
+}
+
+.honeycomb-dense-bg {
+  background-color: #000000;
+  background-image: var(--honeycomb-dense-bg);
+  background-attachment: fixed;
+}
+
+/* Alternative: Subtle hexagons with gradient */
+:root {
+  --honeycomb-subtle-bg: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cdefs%3E%3ClinearGradient id='grad2' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' style='stop-color:%23222222;stop-opacity:0.25' /%3E%3Cstop offset='100%25' style='stop-color:%23111111;stop-opacity:0.15' /%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='80' height='80' fill='%23000000'/%3E%3Cg fill='url(%23grad2)' opacity='0.5'%3E%3Cpolygon points='40,5 55,12.5 55,27.5 40,35 25,27.5 25,12.5'/%3E%3Cpolygon points='40,45 55,52.5 55,67.5 40,75 25,67.5 25,52.5'/%3E%3Cpolygon points='0,25 15,32.5 15,47.5 0,55 -15,47.5 -15,32.5'/%3E%3Cpolygon points='80,25 95,32.5 95,47.5 80,55 65,47.5 65,32.5'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.honeycomb-subtle-bg {
+  background-color: #000000;
+  background-image: var(--honeycomb-subtle-bg);
+  background-attachment: fixed;
+}

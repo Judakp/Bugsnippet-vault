@@ -1,0 +1,27 @@
+<svg width="60" height="60" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg" style="background: black; display: block;">
+  <defs>
+    <pattern id="honeycomb" x="0" y="0" width="60" height="60" patternUnits="userSpaceOnUse">
+      <!-- Hexagon row 1 -->
+      <polygon points="30,0 40,8.66 40,25.98 30,34.64 20,25.98 20,8.66" 
+               fill="none" stroke="#333333" stroke-width="1" stroke-opacity="0.4"/>
+      
+      <!-- Hexagon row 2 left -->
+      <polygon points="0,15 10,23.66 10,40.98 0,49.64 -10,40.98 -10,23.66" 
+               fill="none" stroke="#404040" stroke-width="1" stroke-opacity="0.4"/>
+      
+      <!-- Hexagon row 2 right -->
+      <polygon points="60,15 70,23.66 70,40.98 60,49.64 50,40.98 50,23.66" 
+               fill="none" stroke="#333333" stroke-width="1" stroke-opacity="0.4"/>
+      
+      <!-- Hexagon row 3 -->
+      <polygon points="30,30 40,38.66 40,55.98 30,64.64 20,55.98 20,38.66" 
+               fill="none" stroke="#404040" stroke-width="1" stroke-opacity="0.4"/>
+    </pattern>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="60" height="60" fill="#000000"/>
+  
+  <!-- Pattern -->
+  <rect width="60" height="60" fill="url(#honeycomb)"/>
+</svg>
